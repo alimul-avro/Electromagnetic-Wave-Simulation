@@ -60,7 +60,7 @@ Open `index.html` in your browser to run the simulation locally. No build step o
 1. **Clone or Download** this repository.
 2. **Open `index.html`** in any modern web browser (Chrome, Firefox, Edge, Safari).
 
-No dependencies or build tools are required. All libraries are loaded via CDN.
+No build tools are required. An internet connection is needed the first time, because Three.js loads from a CDN.
 
 ## Dependencies
 
@@ -73,10 +73,6 @@ index.html      # Main application file
 README.md       # Project documentation
 ```
 
-## Screenshots
-
-> _Add screenshots here if desired._
-
 ## License
 
-This project is open source and available under the MIT License.
+This project is open source and available under the [MIT License](LICENSE).
