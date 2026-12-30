@@ -1,4 +1,17 @@
-# 3D Electromagnetic Wave Simulation
+<h1 align="center">🌊 3D Electromagnetic Wave Simulation</h1>
+
+<p align="center">
+  <strong>Real-time interactive 3D visualization of orthogonal electric (E) and magnetic (B) wave propagation</strong><br />
+  Runs directly in the browser with zero installation
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Domain-Physics%20Simulation-6366f1?style=for-the-badge" alt="Physics Simulation" />
+  <img src="https://img.shields.io/badge/Stack-HTML5%20%C2%B7%20JavaScript-0ea5e9?style=for-the-badge" alt="HTML5 JavaScript" />
+  <img src="https://img.shields.io/badge/Mode-Interactive%203D-10b981?style=for-the-badge" alt="Interactive 3D" />
+</p>
+
+---
 
 A real-time, interactive 3D visualization of electromagnetic wave propagation using [Three.js](https://threejs.org/). This project demonstrates the relationship between electric and magnetic fields in a traveling wave, allowing users to adjust parameters and observe the effects in real time.
 
