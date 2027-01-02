@@ -15,6 +15,14 @@
 
 A real-time, interactive 3D visualization of electromagnetic wave propagation using [Three.js](https://threejs.org/). This project demonstrates the relationship between electric and magnetic fields in a traveling wave, allowing users to adjust parameters and observe the effects in real time.
 
+<!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
+## Try it live
+
+See the electric and magnetic fields in 3D. **[Open 3D Electromagnetic Wave](https://alimul-avro.github.io/electromagnetic-wave/)**. It is free and runs in your browser.
+
+<a href="https://alimul-avro.github.io/electromagnetic-wave/"><img src="https://alimul-avro.github.io/home/img/tool-electromagnetic-wave.webp" width="560" alt="3D Electromagnetic Wave" /></a>
+<!-- tour:end -->
+
 ## Features
 
 - **3D Visualization**: See electric (E) and magnetic (B) field oscillations and their propagation in space.
